@@ -1,0 +1,10 @@
+/vendor/
+composer.phar
+composer.lock
+
+/uploads/qr/*
+!/uploads/qr/.gitkeep
+
+.DS_Store
+*.log
+.env
